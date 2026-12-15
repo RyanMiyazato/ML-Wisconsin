@@ -1,0 +1,29 @@
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Arquivos gerados
+models/*.joblib
+outputs/*
+
+# Exceções para manter as pastas
+!models/.gitkeep
+!outputs/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
